@@ -5,6 +5,7 @@
  */
 package quanlyktx.model;
 
+import java.math.BigDecimal;
 import java.util.Date;
 
 /**
@@ -12,47 +13,45 @@ import java.util.Date;
  * @author luong
  */
 public class HopDong {
-    String ID_HopDong;
-    String IDQuanLy;
+    String MaHD;
     String MSSV;
     String MaPhong;
-    int SoTienTra;
-    Date HanTra;
-    int TinhTrang;
-    Date NgayDangKy;
+    String MaNV;
+    Date NgayLap;
+    Date NgayBatDau;
     Date NgayKetThuc;
-    Date NgayRoiDi;
+    BigDecimal TienCoc;
+    BigDecimal DonGiaApDung;
+    BigDecimal TyLeMienGiam;
+    String TrangThai;
 
     public HopDong() {
     }
 
-    public HopDong(String ID_HopDong, String IDQuanLy, String MSSV, String MaPhong, int SoTienTra, Date HanTra, int TinhTrang, Date NgayDangKy, Date NgayKetThuc, Date NgayRoiDi) {
-        this.ID_HopDong = ID_HopDong;
-        this.IDQuanLy = IDQuanLy;
+    public HopDong(String MaHD, String MaNV, String MSSV, String MaPhong, Date NgayLap, Date NgayBatDau, String TrangThai, Date NgayKetThuc, BigDecimal TienCoc, BigDecimal DonGiaApDung, BigDecimal TyLeMienGiam) {
+        this.MaHD = MaHD;
+        this.MaNV = MaNV;
         this.MSSV = MSSV;
         this.MaPhong = MaPhong;
-        this.SoTienTra = SoTienTra;
-        this.HanTra = HanTra;
-        this.TinhTrang = TinhTrang;
-        this.NgayDangKy = NgayDangKy;
+        this.NgayLap = NgayLap;
+        this.NgayBatDau = NgayBatDau;
+        this.TrangThai = TrangThai;
+        this.DonGiaApDung = DonGiaApDung;
         this.NgayKetThuc = NgayKetThuc;
-        this.NgayRoiDi = NgayRoiDi;
+        this.TienCoc = TienCoc;
+        this.TyLeMienGiam = TyLeMienGiam;
     }
 
-    public String getID_HopDong() {
-        return ID_HopDong;
+    public String getMaHD() {
+        return MaHD;
     }
 
-    public void setID_HopDong(String ID_HopDong) {
-        this.ID_HopDong = ID_HopDong;
+    public void setMaHD(String MaHD) { this.MaHD = MaHD;}
+
+    public String getMaNV(){ return MaNV;
     }
 
-    public String getIDQuanLy() {
-        return IDQuanLy;
-    }
-
-    public void setIDQuanLy(String IDQuanLy) {
-        this.IDQuanLy = IDQuanLy;
+    public void setMaNV(String MaNV) { this.MaNV = MaNV;
     }
 
     public String getMSSV() {
@@ -71,36 +70,36 @@ public class HopDong {
         this.MaPhong = MaPhong;
     }
 
-    public int getSoTienTra() {
-        return SoTienTra;
+    public Date getNgayLap() {
+        return NgayLap;
     }
 
-    public void setSoTienTra(int SoTienTra) {
-        this.SoTienTra = SoTienTra;
+    public void setNgayLap(Date NgayLap) {
+        this.NgayLap = NgayLap;
     }
 
-    public Date getHanTra() {
-        return HanTra;
+    public Date getNgayBatDau() {
+        return NgayBatDau;
     }
 
-    public void setHanTra(Date HanTra) {
-        this.HanTra = HanTra;
+    public void setNgayBatDau(Date NgayBatDau) {
+        this.NgayBatDau = NgayBatDau;
     }
 
-    public int getTinhTrang() {
-        return TinhTrang;
+    public String getTrangThai() {
+        return TrangThai;
     }
 
-    public void setTinhTrang(int TinhTrang) {
-        this.TinhTrang = TinhTrang;
+    public void setTrangThai(String TrangThai) {
+        this.TrangThai = TrangThai;
     }
 
-    public Date getNgayDangKy() {
-        return NgayDangKy;
+    public BigDecimal getDonGiaApDung() {
+        return DonGiaApDung;
     }
 
-    public void setNgayDangKy(Date NgayDangKy) {
-        this.NgayDangKy = NgayDangKy;
+    public void setDonGiaApDung(BigDecimal DonGiaApDung) {
+        this.DonGiaApDung = DonGiaApDung;
     }
 
     public Date getNgayKetThuc() {
@@ -111,13 +110,19 @@ public class HopDong {
         this.NgayKetThuc = NgayKetThuc;
     }
 
-    public Date getNgayRoiDi() {
-        return NgayRoiDi;
+    public BigDecimal getTienCoc() {
+        return TienCoc;
     }
 
-    public void setNgayRoiDi(Date NgayRoiDi) {
-        this.NgayRoiDi = NgayRoiDi;
+    public void setNgayRoiDi(BigDecimal TienCoc) {
+        this.TienCoc = TienCoc;
     }
     
-    
+    public BigDecimal getTyLeMienGiam() {
+        return TyLeMienGiam;
+    }
+
+    public void setTyLeMienGiam(BigDecimal TyLeMienGiam) {
+        this.TyLeMienGiam = TyLeMienGiam;
+    }
 }

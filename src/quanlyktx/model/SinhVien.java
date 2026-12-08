@@ -5,6 +5,7 @@
  */
 package quanlyktx.model;
 
+import java.math.BigDecimal;
 import java.util.Date;
 
 /**
@@ -13,74 +14,116 @@ import java.util.Date;
  */
 public class SinhVien {
     String MSSV;
+    String HoDem;
     String Ten;
     Date NgaySinh;
     String GioiTinh;
-    String QueQuan;
-    String SDT;
+    String CCCD;
+    String SoDienThoai;
+    String Email;
+    String Lop;
+    String Khoa;
     String DiaChi;
-    String TTKSinhVien;
+    String DoiTuongUuTien;
+    BigDecimal TyLeMienGiam;
 
     public SinhVien() {
     }
 
-    public SinhVien(String MSSV, String Ten, Date NgaySinh, String GioiTinh, String QueQuan, String SDT, String DiaChi, String TTKSinhVien) {
+    public SinhVien(String MSSV, String hoDem, String Ten, Date NgaySinh, String GioiTinh, String CCCD, String SoDienThoai, String Email, String Lop, String Khoa, String DiaChi, String DoiTuongUuTien, BigDecimal TyLeMienGiam) {
         this.MSSV = MSSV;
+        this.HoDem = hoDem;
         this.Ten = Ten;
         this.NgaySinh = NgaySinh;
         this.GioiTinh = GioiTinh;
-        this.QueQuan = QueQuan;
-        this.SDT = SDT;
+        this.CCCD = CCCD;
+        this.SoDienThoai = SoDienThoai;
+        this.Email = Email;
+        this.Lop = Lop;
+        this.Khoa = Khoa;
         this.DiaChi = DiaChi;
-        this.TTKSinhVien = TTKSinhVien;
+        this.DoiTuongUuTien = DoiTuongUuTien;
+        this.TyLeMienGiam = TyLeMienGiam;
     }
 
-    public String getMSSV() {
+    public String getMaSV() {
         return MSSV;
     }
 
-    public void setMSSV(String MSSV) {
+    public void setMaSV(String maSV) {
         this.MSSV = MSSV;
+    }
+
+    public String getHoDem() {
+        return HoDem;
+    }
+
+    public void setHoDem(String hoDem) {
+        this.HoDem = hoDem;
     }
 
     public String getTen() {
         return Ten;
     }
 
-    public void setTen(String Ten) {
-        this.Ten = Ten;
+    public void setTen(String ten) {
+        this.Ten = ten;
     }
 
     public Date getNgaySinh() {
         return NgaySinh;
     }
 
-    public void setNgaySinh(Date NgaySinh) {
-        this.NgaySinh = NgaySinh;
+    public void setNgaySinh(Date ngaySinh) {
+        this.NgaySinh = ngaySinh;
     }
 
     public String getGioiTinh() {
         return GioiTinh;
     }
 
-    public void setGioiTinh(String GioiTinh) {
-        this.GioiTinh = GioiTinh;
+    public void setGioiTinh(String gioiTinh) {
+        this.GioiTinh = gioiTinh;
     }
 
-    public String getQueQuan() {
-        return QueQuan;
+    public String getCCCD() {
+        return CCCD;
     }
 
-    public void setQueQuan(String QueQuan) {
-        this.QueQuan = QueQuan;
+    public void setCCCD(String CCCD) {
+        this.CCCD = CCCD;
     }
 
-    public String getSDT() {
-        return SDT;
+    public String getSoDienThoai() {
+        return SoDienThoai;
     }
 
-    public void setSDT(String SDT) {
-        this.SDT = SDT;
+    public void setSoDienThoai(String SoDienThoai) {
+        this.SoDienThoai = SoDienThoai;
+    }
+
+    public String getEmail() {
+        return Email;
+    }
+
+    public void setEmail(String Email) {
+        this.Email = Email;
+    }
+
+    public String getLop() {
+        return Lop;
+    }
+
+    public void setLop(String Lop) {
+        this.Lop = Lop;
+    }
+
+    public String getKhoa() {
+        return Khoa;
+    }
+
+    public void setKhoa(String Khoa) {
+        this.Khoa = Khoa;
     }
 
     public String getDiaChi() {
@@ -91,12 +134,19 @@ public class SinhVien {
         this.DiaChi = DiaChi;
     }
 
-    public String getTTKSinhVien() {
-        return TTKSinhVien;
+    public String getDoiTuongUuTien() {
+        return DoiTuongUuTien;
     }
 
-    public void setTTKSinhVien(String TTKSinhVien) {
-        this.TTKSinhVien = TTKSinhVien;
+    public void setDoiTuongUuTien(String DoiTuongUuTien) {
+        this.DoiTuongUuTien = DoiTuongUuTien;
     }
-    
+
+    public BigDecimal getTyLeMienGiam() {
+        return TyLeMienGiam;
+    }
+
+    public void setTyLeMienGiam(BigDecimal TyLeMienGiam) {
+        this.TyLeMienGiam = TyLeMienGiam;
+    }
 }

@@ -5,6 +5,8 @@
  */
 package quanlyktx.model;
 
+import java.math.BigDecimal;
+
 /**
  *
  * @author luong
@@ -12,39 +14,68 @@ package quanlyktx.model;
 public class LoaiPhong {
     String MaLoaiPhong;
     String TenLoaiPhong;
-    int GiaTien;
+    int SucChua;
+    BigDecimal DonGiaPhong;
+    BigDecimal DinhMucDien;
+    BigDecimal DinhMucNuoc;
 
     public LoaiPhong() {
     }
 
-    public LoaiPhong(String MaLoaiPhong, String TenLoaiPhong, int GiaTien) {
+    public LoaiPhong(String MaLoaiPhong, String TenLoaiPhong, int SucChua, BigDecimal DinhMucDien, BigDecimal DinhMucNuoc) {
         this.MaLoaiPhong = MaLoaiPhong;
         this.TenLoaiPhong = TenLoaiPhong;
-        this.GiaTien = GiaTien;
+        this.SucChua = SucChua;
+        this.DinhMucDien = DinhMucDien;
+        this.DinhMucNuoc = DinhMucNuoc;
     }
 
     public String getMaLoaiPhong() {
         return MaLoaiPhong;
     }
 
-    public void setMaLoaiPhong(String MaLoaiPhong) {
-        this.MaLoaiPhong = MaLoaiPhong;
+    public void setMaLoaiPhong(String maLoaiPhong) {
+        this.MaLoaiPhong = maLoaiPhong;
     }
 
     public String getTenLoaiPhong() {
         return TenLoaiPhong;
     }
 
-    public void setTenLoaiPhong(String TenLoaiPhong) {
-        this.TenLoaiPhong = TenLoaiPhong;
+    public void setTenLoaiPhong(String tenLoaiPhong) {
+        this.TenLoaiPhong = tenLoaiPhong;
     }
 
-    public int getGiaTien() {
-        return GiaTien;
+    public int getSucChua() {
+        return SucChua;
     }
 
-    public void setGiaTien(int GiaTien) {
-        this.GiaTien = GiaTien;
+    public void setSucChua(int sucChua) {
+        this.SucChua = sucChua;
+    }
+
+    public BigDecimal getDonGiaPhong() {
+        return DonGiaPhong;
+    }
+
+    public void setDonGiaPhong(BigDecimal donGiaPhong) {
+        this.DonGiaPhong = donGiaPhong;
+    }
+
+    public BigDecimal getDinhMucDien() {
+        return DinhMucDien;
+    }
+
+    public void setDinhMucDien(BigDecimal dinhMucDien) {
+        this.DinhMucDien = dinhMucDien;
+    }
+
+    public BigDecimal getDinhMucNuoc() {
+        return DinhMucNuoc;
+    }
+
+    public void setDinhMucNuoc(BigDecimal dinhMucNuoc) {
+        this.DinhMucNuoc = dinhMucNuoc;
     }
     
 }

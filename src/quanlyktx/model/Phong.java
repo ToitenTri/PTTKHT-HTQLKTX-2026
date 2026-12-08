@@ -11,22 +11,23 @@ package quanlyktx.model;
  */
 public class Phong {
     String MaPhong;
-    String MaDay;
-    int ToiThieu;
-    int ToiDa;
-    int  TinhTrang;
+    String MaKhu;
+    String TenPhong;
+    String TinhTrangPhong;
     String MaLoaiPhong;
-
+    int Tang;
+    int DonGiaThang;
     public Phong() {
     }
 
-    public Phong(String MaPhong, String MaDay, int ToiThieu, int ToiDa, int TinhTrang, String MaLoaiPhong) {
+    public Phong(String MaPhong, String MaKhu,String TenPhong, String TinhTrangPhong, String MaLoaiPhong, int Tang, int DonGiaThang) {
         this.MaPhong = MaPhong;
-        this.MaDay = MaDay;
-        this.ToiThieu = ToiThieu;
-        this.ToiDa = ToiDa;
-        this.TinhTrang = TinhTrang;
+        this.MaKhu = MaKhu;
+        this.TenPhong = TenPhong;
+        this.TinhTrangPhong = TinhTrangPhong;
         this.MaLoaiPhong = MaLoaiPhong;
+        this.Tang = Tang;
+        this.DonGiaThang = DonGiaThang;
     }
 
     public String getMaPhong() {
@@ -37,36 +38,36 @@ public class Phong {
         this.MaPhong = MaPhong;
     }
 
-    public String getMaDay() {
-        return MaDay;
+    public String getMaKhu() {
+        return MaKhu;
     }
 
     public void setMaDay(String MaDay) {
-        this.MaDay = MaDay;
+        this.MaKhu = MaKhu;
     }
 
-    public int getToiThieu() {
-        return ToiThieu;
+    public String getTenPhong() {
+        return TenPhong;
     }
 
-    public void setToiThieu(int ToiThieu) {
-        this.ToiThieu = ToiThieu;
+    public void setTenPhong(int ToiThieu) {
+        this.TenPhong = TenPhong;
     }
 
-    public int getToiDa() {
-        return ToiDa;
+    public int getTang() {
+        return Tang;
     }
 
-    public void setToiDa(int ToiDa) {
-        this.ToiDa = ToiDa;
+    public void setToiDa(int Tang) {
+        this.Tang = Tang;
     }
 
-    public int getTinhTrang() {
-        return TinhTrang;
+    public String getTinhTrangPhong() {
+        return TinhTrangPhong;
     }
 
-    public void setTinhTrang(int TinhTrang) {
-        this.TinhTrang = TinhTrang;
+    public void setTinhTrang(String TinhTrangPhong) {
+        this.TinhTrangPhong = TinhTrangPhong;
     }
 
     public String getMaLoaiPhong() {
@@ -76,5 +77,12 @@ public class Phong {
     public void setMaLoaiPhong(String MaLoaiPhong) {
         this.MaLoaiPhong = MaLoaiPhong;
     }
-    
+
+    public int getDonGiaThang() {
+        return DonGiaThang;
+    }
+
+    public void setDonGiaThang(int DonGiaThang) {
+        this.DonGiaThang = DonGiaThang;
+    }
 }
