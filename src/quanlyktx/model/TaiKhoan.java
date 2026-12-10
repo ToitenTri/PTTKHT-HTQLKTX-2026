@@ -1,68 +1,41 @@
 package quanlyktx.model;
 
 public class TaiKhoan {
-    /*
-     * To change this license header, choose License Headers in Project Properties.
-     * To change this template file, choose Tools | Templates
-     * and open the template in the editor.
-     */
+    private String tenDangNhap;
+    private String matKhau;
+    private String vaiTro;     // ADMIN, HOSO, THUNGAN, SINHVIEN
+    private String maNV;       // null nếu là sinh viên
+    private String maSV;       // null nếu là cán bộ
+    private String trangThai;
 
-
-    /**
-     *
-     * @author luong
-     */
-        String MSSV;
-        String TenTK;
-        String MatKhau;
-        String Email;
-        String VaiTro;
-
-        public TaiKhoan() {
-        }
-
-        public TaiKhoan(String MSSV, String TenTK, String MatKhau, String Email, int ID_role) {
-            this.MSSV = MSSV;
-            this.TenTK = TenTK;
-            this.MatKhau = MatKhau;
-            this.Email = Email;
-            this.VaiTro = VaiTro;
-        }
-
-        public String getMSSV() { return MSSV;}
-
-    public void setMSSV(String MSSV) { this.MSSV = MSSV; }
-
-        public String getTenTK() {
-            return TenTK;
-        }
-
-        public void setTenTK(String TenTK) {
-            this.TenTK = TenTK;
-        }
-
-        public String getMatKhau() {
-            return MatKhau;
-        }
-
-        public void setMatKhau(String MatKhau) {
-            this.MatKhau = MatKhau;
-        }
-
-        public String getEmail() {
-            return Email;
-        }
-
-        public void setEmail(String Email) {
-            this.Email = Email;
-        }
-
-        public String getID_role() {
-            return VaiTro;
-        }
-
-        public void setID_role(String VaiTro) {
-            this.VaiTro = VaiTro;
-        }
-
+    public TaiKhoan() {
     }
+
+    public TaiKhoan(String tenDangNhap, String matKhau, String vaiTro,
+                    String maNV, String maSV, String trangThai) {
+        this.tenDangNhap = tenDangNhap;
+        this.matKhau = matKhau;
+        this.vaiTro = vaiTro;
+        this.maNV = maNV;
+        this.maSV = maSV;
+        this.trangThai = trangThai;
+    }
+
+    public String getTenDangNhap() { return tenDangNhap; }
+    public void setTenDangNhap(String tenDangNhap) { this.tenDangNhap = tenDangNhap; }
+
+    public String getMatKhau() { return matKhau; }
+    public void setMatKhau(String matKhau) { this.matKhau = matKhau; }
+
+    public String getVaiTro() { return vaiTro; }
+    public void setVaiTro(String vaiTro) { this.vaiTro = vaiTro; }
+
+    public String getMaNV() { return maNV; }
+    public void setMaNV(String maNV) { this.maNV = maNV; }
+
+    public String getMaSV() { return maSV; }
+    public void setMaSV(String maSV) { this.maSV = maSV; }
+
+    public String getTrangThai() { return trangThai; }
+    public void setTrangThai(String trangThai) { this.trangThai = trangThai; }
+}

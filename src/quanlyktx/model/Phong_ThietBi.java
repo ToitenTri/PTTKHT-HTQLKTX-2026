@@ -1,50 +1,30 @@
 package quanlyktx.model;
 
 public class Phong_ThietBi {
-    String MaPhong;
-    String MaThietBi;
-    int SoLuong;
-    String TinhTrang;
+    private String MaPhong;
+    private String MaThietBi;
+    private int SoLuong;
+    private String TinhTrang;
 
     public Phong_ThietBi() {
     }
 
-    public Phong_ThietBi(String MaPhong, String MaThietBi,int SoLuong, String TinhTrang) {
-        this.MaPhong = MaPhong;
-        this.MaThietBi = MaThietBi;
-        this.SoLuong = SoLuong;
-        this.TinhTrang = TinhTrang;
+    public Phong_ThietBi(String maPhong, String maThietBi, int soLuong, String tinhTrang) {
+        this.MaPhong = maPhong;
+        this.MaThietBi = maThietBi;
+        this.SoLuong = soLuong;
+        this.TinhTrang = tinhTrang;
     }
 
-    public String getMaPhong() {
-        return MaPhong;
-    }
+    public String getMaPhong() { return MaPhong; }
+    public void setMaPhong(String maPhong) { this.MaPhong = maPhong; }
 
-    public void setMaPhong(String MaPhong) {
-        this.MaPhong = MaPhong;
-    }
+    public String getMaThietBi() { return MaThietBi; }
+    public void setMaThietBi(String maThietBi) { this.MaThietBi = maThietBi; }
 
-    public String getMaThietBi() {
-        return MaThietBi;
-    }
+    public int getSoLuong() { return SoLuong; }
+    public void setSoLuong(int soLuong) { this.SoLuong = soLuong; }
 
-    public void setMaThietBi(String MaThietBi) {
-        this.MaThietBi = MaThietBi;
-    }
-
-    public int getSoLuong() {
-        return SoLuong;
-    }
-
-    public void setSoLuong(int SoLuong) {
-        this.SoLuong = SoLuong;
-    }
-
-    public String getTinhTrang() {
-        return TinhTrang;
-    }
-
-    public void setTinhTrang(String TinhTrang) {
-        this.TinhTrang = TinhTrang;
-    }
+    public String getTinhTrang() { return TinhTrang; }
+    public void setTinhTrang(String tinhTrang) { this.TinhTrang = tinhTrang; }
 }

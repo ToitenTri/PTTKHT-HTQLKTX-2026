@@ -3,48 +3,30 @@ package quanlyktx.model;
 import java.math.BigDecimal;
 
 public class ThietBi {
-    String MaThietBi;
-    String TenThietBi;
-    String DonViTinh;
-    BigDecimal DonGiaDenBu;
+    private String MaThietBi;
+    private String TenThietBi;
+    private String DonViTinh;
+    private BigDecimal DonGiaDenBu;
 
-    public ThietBi(String MaThietBi, String TenThietBi, String DonViTinh, BigDecimal DonGiaDenBu) {
-        this.MaThietBi = MaThietBi;
-        this.TenThietBi = TenThietBi;
-        this.DonViTinh = DonViTinh;
-        this.DonGiaDenBu = DonGiaDenBu;
+    public ThietBi() {
     }
 
-    public String getMaThietBi() {
-        return MaThietBi;
+    public ThietBi(String maThietBi, String tenThietBi, String donViTinh, BigDecimal donGiaDenBu) {
+        this.MaThietBi = maThietBi;
+        this.TenThietBi = tenThietBi;
+        this.DonViTinh = donViTinh;
+        this.DonGiaDenBu = donGiaDenBu;
     }
 
-    public void setMaThietBi(String MaThietBi) {
-        this.MaThietBi = MaThietBi;
-    }
+    public String getMaThietBi() { return MaThietBi; }
+    public void setMaThietBi(String maThietBi) { this.MaThietBi = maThietBi; }
 
-    public String getTenThietBi() {
-        return TenThietBi;
-    }
+    public String getTenThietBi() { return TenThietBi; }
+    public void setTenThietBi(String tenThietBi) { this.TenThietBi = tenThietBi; }
 
-    public void setTenThietBi(String TenThietBi) {
-        this.TenThietBi = TenThietBi;
-    }
+    public String getDonViTinh() { return DonViTinh; }
+    public void setDonViTinh(String donViTinh) { this.DonViTinh = donViTinh; }
 
-    public String getDonViTinh() {
-        return DonViTinh;
-    }
-
-    public void setDonViTinh(String DonViTinh) {
-        this.DonViTinh = DonViTinh;
-    }
-
-    public BigDecimal getDonGiaDenBu() {
-        return DonGiaDenBu;
-    }
-
-    public void setDonGiaDenBu(BigDecimal DonGiaDenBu) {
-        this.DonGiaDenBu = DonGiaDenBu;
-    }
+    public BigDecimal getDonGiaDenBu() { return DonGiaDenBu; }
+    public void setDonGiaDenBu(BigDecimal donGiaDenBu) { this.DonGiaDenBu = donGiaDenBu; }
 }
-

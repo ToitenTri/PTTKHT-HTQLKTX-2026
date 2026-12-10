@@ -13,61 +13,30 @@ public class TamTru {
     public TamTru() {
     }
 
-    public TamTru(String MaTamTru, String MaSV, String MaPhong, String MaNV,
-                  Date NgayLap, Date NgayBatDau) {
-        this.MaTamTru = MaTamTru;
-        this.MaSV = MaSV;
-        this.MaPhong = MaPhong;
-        this.MaNV = MaNV;
-        this.NgayLap = NgayLap;
-        this.NgayBatDau = NgayBatDau;
+    public TamTru(String maTamTru, String maSV, String maPhong, String maNV, Date ngayLap, Date ngayBatDau) {
+        this.MaTamTru = maTamTru;
+        this.MaSV = maSV;
+        this.MaPhong = maPhong;
+        this.MaNV = maNV;
+        this.NgayLap = ngayLap;
+        this.NgayBatDau = ngayBatDau;
     }
 
-    public String getMaTamTru() {
-        return MaTamTru;
-    }
+    public String getMaTamTru() { return MaTamTru; }
+    public void setMaTamTru(String maTamTru) { this.MaTamTru = maTamTru; }
 
-    public void setMaTamTru(String MaTamTru) {
-        this.MaTamTru = MaTamTru;
-    }
+    public String getMaSV() { return MaSV; }
+    public void setMaSV(String maSV) { this.MaSV = maSV; }
 
-    public String getMaSV() {
-        return MaSV;
-    }
+    public String getMaPhong() { return MaPhong; }
+    public void setMaPhong(String maPhong) { this.MaPhong = maPhong; }
 
-    public void setMaSV(String MaSV) {
-        this.MaSV = MaSV;
-    }
+    public String getMaNV() { return MaNV; }
+    public void setMaNV(String maNV) { this.MaNV = maNV; }
 
-    public String getMaPhong() {
-        return MaPhong;
-    }
+    public Date getNgayLap() { return NgayLap; }
+    public void setNgayLap(Date ngayLap) { this.NgayLap = ngayLap; }
 
-    public void setMaPhong(String MaPhong) {
-        this.MaPhong = MaPhong;
-    }
-
-    public String getMaNV() {
-        return MaNV;
-    }
-
-    public void setMaNV(String MaNV) {
-        this.MaNV = MaNV;
-    }
-
-    public Date getNgayLap() {
-        return NgayLap;
-    }
-
-    public void setNgayLap(Date ngayLap) {
-        this.NgayLap = NgayLap;
-    }
-
-    public Date getNgayBatDau() {
-        return NgayBatDau;
-    }
-
-    public void setNgayBatDau(Date NgayBatDau) {
-        this.NgayBatDau = NgayBatDau;
-    }
+    public Date getNgayBatDau() { return NgayBatDau; }
+    public void setNgayBatDau(Date ngayBatDau) { this.NgayBatDau = ngayBatDau; }
 }

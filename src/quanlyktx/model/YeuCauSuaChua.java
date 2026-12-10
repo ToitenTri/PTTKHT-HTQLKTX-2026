@@ -16,79 +16,39 @@ public class YeuCauSuaChua {
     public YeuCauSuaChua() {
     }
 
-    public YeuCauSuaChua(String MaYeuCau, String MaSV, String MaPhong, String MaNV,
-                         Date NgayBao, String TrangThai, String KetQua, BigDecimal ChiPhiDenBu) {
-        this.MaYeuCau = MaYeuCau;
-        this.MaSV = MaSV;
-        this.MaPhong = MaPhong;
-        this.MaNV = MaNV;
-        this.NgayBao = NgayBao;
-        this.TrangThai = TrangThai;
-        this.KetQua = KetQua;
-        this.ChiPhiDenBu = ChiPhiDenBu;
+    public YeuCauSuaChua(String maYeuCau, String maSV, String maPhong, String maNV,
+                         Date ngayBao, String trangThai, String ketQua, BigDecimal chiPhiDenBu) {
+        this.MaYeuCau = maYeuCau;
+        this.MaSV = maSV;
+        this.MaPhong = maPhong;
+        this.MaNV = maNV;
+        this.NgayBao = ngayBao;
+        this.TrangThai = trangThai;
+        this.KetQua = ketQua;
+        this.ChiPhiDenBu = chiPhiDenBu;
     }
 
-    public String getMaYeuCau() {
-        return MaYeuCau;
-    }
+    public String getMaYeuCau() { return MaYeuCau; }
+    public void setMaYeuCau(String maYeuCau) { this.MaYeuCau = maYeuCau; }
 
-    public void setMaYeuCau(String MaYeuCau) {
-        this.MaYeuCau = MaYeuCau;
-    }
+    public String getMaSV() { return MaSV; }
+    public void setMaSV(String maSV) { this.MaSV = maSV; }
 
-    public String getMaSV() {
-        return MaSV;
-    }
+    public String getMaPhong() { return MaPhong; }
+    public void setMaPhong(String maPhong) { this.MaPhong = maPhong; }
 
-    public void setMaSV(String maSV) {
-        this.MaSV = MaSV;
-    }
+    public String getMaNV() { return MaNV; }
+    public void setMaNV(String maNV) { this.MaNV = maNV; }
 
-    public String getMaPhong() {
-        return MaPhong;
-    }
+    public Date getNgayBao() { return NgayBao; }
+    public void setNgayBao(Date ngayBao) { this.NgayBao = ngayBao; }
 
-    public void setMaPhong(String MaPhong) {
-        this.MaPhong = MaPhong;
-    }
+    public String getTrangThai() { return TrangThai; }
+    public void setTrangThai(String trangThai) { this.TrangThai = trangThai; }
 
-    public String getMaNV() {
-        return MaNV;
-    }
+    public String getKetQua() { return KetQua; }
+    public void setKetQua(String ketQua) { this.KetQua = ketQua; }
 
-    public void setMaNV(String MaNV) {
-        this.MaNV = MaNV;
-    }
-
-    public Date getNgayBao() {
-        return NgayBao;
-    }
-
-    public void setNgayBao(Date NgayBao) {
-        this.NgayBao = NgayBao;
-    }
-
-    public String getTrangThai() {
-        return TrangThai;
-    }
-
-    public void setTrangThai(String TrangThai) {
-        this.TrangThai = TrangThai;
-    }
-
-    public String getKetQua() {
-        return KetQua;
-    }
-
-    public void setKetQua(String KetQua) {
-        this.KetQua = KetQua;
-    }
-
-    public BigDecimal getChiPhiDenBu() {
-        return ChiPhiDenBu;
-    }
-
-    public void setChiPhiDenBu(BigDecimal ChiPhiDenBu) {
-        this.ChiPhiDenBu = ChiPhiDenBu;
-    }
+    public BigDecimal getChiPhiDenBu() { return ChiPhiDenBu; }
+    public void setChiPhiDenBu(BigDecimal chiPhiDenBu) { this.ChiPhiDenBu = chiPhiDenBu; }
 }

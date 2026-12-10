@@ -14,70 +14,35 @@ public class ViPham {
     public ViPham() {
     }
 
-    public ViPham(String MaVP, String MaSV, String MaPhong, String MaNV,
-                  Date NgayViPham, String NoiDungViPham, String HinhThucXuLy) {
-        this.MaVP = MaVP;
-        this.MaSV = MaSV;
-        this.MaPhong = MaPhong;
-        this.MaNV = MaNV;
-        this.NgayViPham = NgayViPham;
-        this.NoiDungViPham = NoiDungViPham;
-        this.HinhThucXuLy = HinhThucXuLy;
+    public ViPham(String maVP, String maSV, String maPhong, String maNV,
+                  Date ngayViPham, String noiDungViPham, String hinhThucXuLy) {
+        this.MaVP = maVP;
+        this.MaSV = maSV;
+        this.MaPhong = maPhong;
+        this.MaNV = maNV;
+        this.NgayViPham = ngayViPham;
+        this.NoiDungViPham = noiDungViPham;
+        this.HinhThucXuLy = hinhThucXuLy;
     }
 
-    public String getMaVP() {
-        return MaVP;
-    }
+    public String getMaVP() { return MaVP; }
+    public void setMaVP(String maVP) { this.MaVP = maVP; }
 
-    public void setMaVP(String MaVP) {
-        this.MaVP = MaVP;
-    }
+    public String getMaSV() { return MaSV; }
+    public void setMaSV(String maSV) { this.MaSV = maSV; }
 
-    public String getMaSV() {
-        return MaSV;
-    }
+    public String getMaPhong() { return MaPhong; }
+    public void setMaPhong(String maPhong) { this.MaPhong = maPhong; }
 
-    public void setMaSV(String MaSV) {
-        this.MaSV = MaSV;
-    }
+    public String getMaNV() { return MaNV; }
+    public void setMaNV(String maNV) { this.MaNV = maNV; }
 
-    public String getMaPhong() {
-        return MaPhong;
-    }
+    public Date getNgayViPham() { return NgayViPham; }
+    public void setNgayViPham(Date ngayViPham) { this.NgayViPham = ngayViPham; }
 
-    public void setMaPhong(String MaPhong) {
-        this.MaPhong = MaPhong;
-    }
+    public String getNoiDungViPham() { return NoiDungViPham; }
+    public void setNoiDungViPham(String noiDungViPham) { this.NoiDungViPham = noiDungViPham; }
 
-    public String getMaNV() {
-        return MaNV;
-    }
-
-    public void setMaNV(String maNV) {
-        this.MaNV = MaNV;
-    }
-
-    public Date getNgayViPham() {
-        return NgayViPham;
-    }
-
-    public void setNgayViPham(Date NgayViPham) {
-        this.NgayViPham = NgayViPham;
-    }
-
-    public String getNoiDungViPham() {
-        return NoiDungViPham;
-    }
-
-    public void setNoiDungViPham(String NoiDungViPham) {
-        this.NoiDungViPham = NoiDungViPham;
-    }
-
-    public String getHinhThucXuLy() {
-        return HinhThucXuLy;
-    }
-
-    public void setHinhThucXuLy(String HinhThucXuLy) {
-        this.HinhThucXuLy = HinhThucXuLy;
-    }
+    public String getHinhThucXuLy() { return HinhThucXuLy; }
+    public void setHinhThucXuLy(String hinhThucXuLy) { this.HinhThucXuLy = hinhThucXuLy; }
 }
