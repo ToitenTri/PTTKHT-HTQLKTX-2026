@@ -1,123 +1,85 @@
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
 package quanlyktx.model;
 
+import java.math.BigDecimal;
+import java.time.LocalDate;
 import java.util.Date;
 
-/**
- *
- * @author luong
- */
 public class HopDong {
-    String ID_HopDong;
-    String IDQuanLy;
-    String MSSV;
-    String MaPhong;
-    int SoTienTra;
-    Date HanTra;
-    int TinhTrang;
-    Date NgayDangKy;
-    Date NgayKetThuc;
-    Date NgayRoiDi;
+    private String MaHD;
+    private String MSSV;
+    private String MaPhong;
+    private String MaNV;
+    private Date NgayLap;
+    private Date NgayBatDau;
+    private Date NgayKetThuc;
+    private BigDecimal TienCoc;
+    private BigDecimal DonGiaApDung;
+    private BigDecimal TyLeMienGiam;
+    private String TrangThai;
+
+    /** Hiển thị khi JOIN. */
+    private String hoTenSV;
+    private String tenPhong;
 
     public HopDong() {
     }
 
-    public HopDong(String ID_HopDong, String IDQuanLy, String MSSV, String MaPhong, int SoTienTra, Date HanTra, int TinhTrang, Date NgayDangKy, Date NgayKetThuc, Date NgayRoiDi) {
-        this.ID_HopDong = ID_HopDong;
-        this.IDQuanLy = IDQuanLy;
-        this.MSSV = MSSV;
-        this.MaPhong = MaPhong;
-        this.SoTienTra = SoTienTra;
-        this.HanTra = HanTra;
-        this.TinhTrang = TinhTrang;
-        this.NgayDangKy = NgayDangKy;
-        this.NgayKetThuc = NgayKetThuc;
-        this.NgayRoiDi = NgayRoiDi;
+    public String getMaHD() { return MaHD; }
+    public void setMaHD(String maHD) { this.MaHD = maHD; }
+
+    public String getMSSV() { return MSSV; }
+    public void setMSSV(String mssv) { this.MSSV = mssv; }
+
+    public String getMaSV() { return MSSV; }
+    public void setMaSV(String maSV) { this.MSSV = maSV; }
+
+    public String getMaPhong() { return MaPhong; }
+    public void setMaPhong(String maPhong) { this.MaPhong = maPhong; }
+
+    public String getMaNV() { return MaNV; }
+    public void setMaNV(String maNV) { this.MaNV = maNV; }
+
+    public Date getNgayLap() { return NgayLap; }
+    public void setNgayLap(Date ngayLap) { this.NgayLap = ngayLap; }
+    public void setNgayLap(LocalDate ngayLap) {
+        this.NgayLap = ngayLap == null ? null : java.sql.Date.valueOf(ngayLap);
     }
 
-    public String getID_HopDong() {
-        return ID_HopDong;
+    public Date getNgayBatDau() { return NgayBatDau; }
+    public void setNgayBatDau(Date ngayBatDau) { this.NgayBatDau = ngayBatDau; }
+    public void setNgayBatDau(LocalDate ngayBatDau) {
+        this.NgayBatDau = ngayBatDau == null ? null : java.sql.Date.valueOf(ngayBatDau);
     }
 
-    public void setID_HopDong(String ID_HopDong) {
-        this.ID_HopDong = ID_HopDong;
+    public Date getNgayKetThuc() { return NgayKetThuc; }
+    public void setNgayKetThuc(Date ngayKetThuc) { this.NgayKetThuc = ngayKetThuc; }
+    public void setNgayKetThuc(LocalDate ngayKetThuc) {
+        this.NgayKetThuc = ngayKetThuc == null ? null : java.sql.Date.valueOf(ngayKetThuc);
     }
 
-    public String getIDQuanLy() {
-        return IDQuanLy;
-    }
+    public BigDecimal getTienCoc() { return TienCoc; }
+    public void setTienCoc(BigDecimal tienCoc) { this.TienCoc = tienCoc; }
+    public void setTienCoc(double tienCoc) { this.TienCoc = BigDecimal.valueOf(tienCoc); }
 
-    public void setIDQuanLy(String IDQuanLy) {
-        this.IDQuanLy = IDQuanLy;
-    }
+    public BigDecimal getDonGiaApDung() { return DonGiaApDung; }
+    public void setDonGiaApDung(BigDecimal donGiaApDung) { this.DonGiaApDung = donGiaApDung; }
+    public void setDonGiaApDung(double donGiaApDung) { this.DonGiaApDung = BigDecimal.valueOf(donGiaApDung); }
 
-    public String getMSSV() {
-        return MSSV;
-    }
+    public BigDecimal getTyLeMienGiam() { return TyLeMienGiam; }
+    public void setTyLeMienGiam(BigDecimal tyLeMienGiam) { this.TyLeMienGiam = tyLeMienGiam; }
+    public void setTyLeMienGiam(double tyLeMienGiam) { this.TyLeMienGiam = BigDecimal.valueOf(tyLeMienGiam); }
 
-    public void setMSSV(String MSSV) {
-        this.MSSV = MSSV;
-    }
+    /** Cột CSDL là tylemiengiamapdung. */
+    public BigDecimal getTyLeMienGiamApDung() { return TyLeMienGiam; }
+    public void setTyLeMienGiamApDung(BigDecimal tyLe) { this.TyLeMienGiam = tyLe; }
+    public void setTyLeMienGiamApDung(double tyLe) { this.TyLeMienGiam = BigDecimal.valueOf(tyLe); }
 
-    public String getMaPhong() {
-        return MaPhong;
-    }
+    public String getTrangThai() { return TrangThai; }
+    public void setTrangThai(String trangThai) { this.TrangThai = trangThai; }
 
-    public void setMaPhong(String MaPhong) {
-        this.MaPhong = MaPhong;
-    }
+    public String getHoTenSV() { return hoTenSV; }
+    public void setHoTenSV(String hoTenSV) { this.hoTenSV = hoTenSV; }
 
-    public int getSoTienTra() {
-        return SoTienTra;
-    }
-
-    public void setSoTienTra(int SoTienTra) {
-        this.SoTienTra = SoTienTra;
-    }
-
-    public Date getHanTra() {
-        return HanTra;
-    }
-
-    public void setHanTra(Date HanTra) {
-        this.HanTra = HanTra;
-    }
-
-    public int getTinhTrang() {
-        return TinhTrang;
-    }
-
-    public void setTinhTrang(int TinhTrang) {
-        this.TinhTrang = TinhTrang;
-    }
-
-    public Date getNgayDangKy() {
-        return NgayDangKy;
-    }
-
-    public void setNgayDangKy(Date NgayDangKy) {
-        this.NgayDangKy = NgayDangKy;
-    }
-
-    public Date getNgayKetThuc() {
-        return NgayKetThuc;
-    }
-
-    public void setNgayKetThuc(Date NgayKetThuc) {
-        this.NgayKetThuc = NgayKetThuc;
-    }
-
-    public Date getNgayRoiDi() {
-        return NgayRoiDi;
-    }
-
-    public void setNgayRoiDi(Date NgayRoiDi) {
-        this.NgayRoiDi = NgayRoiDi;
-    }
-    
-    
+    public String getTenPhong() { return tenPhong; }
+    public void setTenPhong(String tenPhong) { this.tenPhong = tenPhong; }
 }

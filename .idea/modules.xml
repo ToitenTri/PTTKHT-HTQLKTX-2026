@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Phan tich va thiet ke.iml" filepath="$PROJECT_DIR$/Phan tich va thiet ke.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jfreechart-1.0.1/jfreechart-1.0.1.iml" filepath="$PROJECT_DIR$/jfreechart-1.0.1/jfreechart-1.0.1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/sqljdbc_9.2/sqljdbc_9.2.iml" filepath="$PROJECT_DIR$/sqljdbc_9.2/sqljdbc_9.2.iml" />
+    </modules>
+  </component>
+</project>
