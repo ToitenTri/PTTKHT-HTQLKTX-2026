@@ -41,11 +41,11 @@ public class DAO {
     private Connection conn;
 
     public DAO() {
-        String url = "jdbc:sqlserver://localhost:1433;databasename=QLY_KTX_Mk3";
-        String user = "sa";
-        String password = "12345678";
+        String url = "jdbc:mysql://localhost:3306/QLY_KTX_Mk3?useUnicode=true&characterEncoding=UTF-8&allowMultiQueries=true&serverTimezone=Asia/Ho_Chi_Minh";
+        String user = "root";
+        String password = "";
         try {
-            Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
+            Class.forName("com.mysql.cj.jdbc.Driver");
             conn = DriverManager.getConnection(url, user, password);
         } catch (Exception e) {
             e.printStackTrace();

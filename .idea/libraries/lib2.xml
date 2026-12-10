@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="lib2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/lib/jfreechart-1.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/AbsoluteLayout.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/junit.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/jcommon-1.0.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/servlet.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/gnujaxp.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/mssql-jdbc-9.2.1.jre8.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/mysql-connector-j-8.4.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
