@@ -19,7 +19,7 @@ public class LoginFrame extends JFrame {
     });
 
     public LoginFrame() {
-        setTitle("Đăng nhập - KTX UTT");
+        setTitle("Đăng nhập - KTX HAU");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(460, 600);
         setLocationRelativeTo(null);
@@ -43,7 +43,7 @@ public class LoginFrame extends JFrame {
         logoLabel.setAlignmentX(Component.LEFT_ALIGNMENT);
         logoLabel.setMaximumSize(new Dimension(Integer.MAX_VALUE, 76));
 
-        JLabel tieuDe = new JLabel("<html><div style='text-align:center'>HỆ THỐNG QUẢN LÝ<br>KÝ TÚC XÁ SINH VIÊN<br>KTX UTT</div></html>", SwingConstants.CENTER);
+        JLabel tieuDe = new JLabel("<html><div style='text-align:center'>HỆ THỐNG QUẢN LÝ<br>KÝ TÚC XÁ SINH VIÊN<br>KTX HAU</div></html>", SwingConstants.CENTER);
         tieuDe.setFont(giaodien.FONT_TIEU_DE);
         tieuDe.setAlignmentX(Component.LEFT_ALIGNMENT);
         tieuDe.setMaximumSize(new Dimension(Integer.MAX_VALUE, 80));
