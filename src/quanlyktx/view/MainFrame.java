@@ -19,6 +19,8 @@ public class MainFrame extends JFrame {
         setSize(1280, 760);
         setMinimumSize(new Dimension(1100, 680));
         setLocationRelativeTo(null);
+        ImageIcon appIcon = giaodien.taiIcon("logo.png", 64, 64);
+        if (appIcon != null) setIconImage(appIcon.getImage());
 
         boolean admin = Session.isAdmin();
         boolean hoSo = admin || Session.isHoSo();
@@ -30,14 +32,14 @@ public class MainFrame extends JFrame {
         sidebar.setPreferredSize(new Dimension(220, 0));
         sidebar.add(Box.createVerticalStrut(12));
 
-        them(sidebar, "Trang chủ", new DashboardPanel(), true);
-        them(sidebar, "Sinh viên", new SinhVienPanel(), hoSo);
-        them(sidebar, "Phòng ở", new PhongPanel(), hoSo);
-        them(sidebar, "Đăng ký", new DangKyPanel(), hoSo);
-        them(sidebar, "Hợp đồng", new HopDongPanel(), hoSo);
-        them(sidebar, "Điện nước", new DienNuocPanel(), thu);
-        them(sidebar, "Hóa đơn", new ThuPhiPanel(), thu);
-        them(sidebar, "Thống kê", new ThongKePanel(), true);
+        them(sidebar, "Trang chủ", "home.png", new DashboardPanel(), true);
+        them(sidebar, "Sinh viên", "student.png", new SinhVienPanel(), hoSo);
+        them(sidebar, "Phòng ở", "room.png", new PhongPanel(), hoSo);
+        them(sidebar, "Đăng ký", "building.png", new DangKyPanel(), hoSo);
+        them(sidebar, "Hợp đồng", "setting.png", new HopDongPanel(), hoSo);
+        them(sidebar, "Điện nước", "building.png", new DienNuocPanel(), thu);
+        them(sidebar, "Hóa đơn", "invoice.png", new ThuPhiPanel(), thu);
+        them(sidebar, "Thống kê", "analytics.png", new ThongKePanel(), true);
 
         center.setBackground(giaodien.NEN);
         add(sidebar, BorderLayout.WEST);
@@ -46,10 +48,10 @@ public class MainFrame extends JFrame {
         if (!menus.isEmpty()) menus.get(0).doClick();
     }
 
-    private void them(JPanel sidebar, String ten, JPanel panel, boolean hien) {
+    private void them(JPanel sidebar, String ten, String iconFile, JPanel panel, boolean hien) {
         if (!hien) return;
         center.add(panel, ten);
-        JButton nut = giaodien.nutMenu(ten);
+        JButton nut = giaodien.nutMenu(ten, iconFile);
         nut.addActionListener(e -> {
             for (JButton b : menus) b.setBackground(giaodien.SIDEBAR);
             nut.setBackground(giaodien.SIDEBAR_CHON);
@@ -68,6 +70,11 @@ public class MainFrame extends JFrame {
                 BorderFactory.createEmptyBorder(10, 16, 10, 16)));
         JLabel title = new JLabel("HỆ THỐNG QUẢN LÝ KÝ TÚC XÁ SINH VIÊN - KTX UTT");
         title.setFont(new Font("SansSerif", Font.BOLD, 16));
+        ImageIcon logoSmall = giaodien.taiIcon("logo.png", 28, 28);
+        if (logoSmall != null) {
+            title.setIcon(logoSmall);
+            title.setIconTextGap(10);
+        }
         String vai = Session.getTkht() == null ? "" : Session.getTkht().getVaiTro();
         String tenVai = switch (vai) {
             case "ADMIN" -> "Lãnh đạo";
@@ -78,6 +85,11 @@ public class MainFrame extends JFrame {
         JLabel user = new JLabel((Session.getTen() == null ? "" : Session.getTen()) + "  ·  " + tenVai);
         user.setFont(giaodien.FONT);
         JButton thoat = new JButton("Đăng xuất");
+        ImageIcon logoutIcon = giaodien.taiIcon("logout.png", 16, 16);
+        if (logoutIcon != null) {
+            thoat.setIcon(logoutIcon);
+            thoat.setIconTextGap(6);
+        }
         thoat.addActionListener(e -> {
             dispose();
             Session.logout();

@@ -21,9 +21,11 @@ public class LoginFrame extends JFrame {
     public LoginFrame() {
         setTitle("Đăng nhập - KTX UTT");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
-        setSize(460, 520);
+        setSize(460, 600);
         setLocationRelativeTo(null);
         setResizable(false);
+        ImageIcon appIcon = giaodien.taiIcon("logo.png", 64, 64);
+        if (appIcon != null) setIconImage(appIcon.getImage());
 
         JPanel nen = new JPanel(new GridBagLayout());
         nen.setBackground(giaodien.SIDEBAR);
@@ -31,8 +33,13 @@ public class LoginFrame extends JFrame {
         JPanel the = new JPanel();
         the.setLayout(new BoxLayout(the, BoxLayout.Y_AXIS));
         the.setBackground(Color.WHITE);
-        the.setBorder(BorderFactory.createEmptyBorder(28, 28, 28, 28));
-        the.setPreferredSize(new Dimension(380, 440));
+        the.setBorder(BorderFactory.createEmptyBorder(24, 28, 24, 28));
+        the.setPreferredSize(new Dimension(380, 520));
+
+        JLabel logoLabel = new JLabel();
+        ImageIcon logo = giaodien.taiIcon("logo.png", 72, 72);
+        if (logo != null) logoLabel.setIcon(logo);
+        logoLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
 
         JLabel tieuDe = new JLabel("<html><div style='text-align:center;width:320px'>HỆ THỐNG QUẢN LÝ<br>KÝ TÚC XÁ SINH VIÊN<br>KTX UTT</div></html>");
         tieuDe.setFont(giaodien.FONT_TIEU_DE);
@@ -65,6 +72,10 @@ public class LoginFrame extends JFrame {
         dangNhap.addActionListener(e -> xuLy());
         getRootPane().setDefaultButton(dangNhap);
 
+        if (logo != null) {
+            the.add(logoLabel);
+            the.add(Box.createVerticalStrut(10));
+        }
         the.add(tieuDe);
         the.add(Box.createVerticalStrut(8));
         the.add(goiY);

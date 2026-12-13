@@ -44,6 +44,8 @@ public class CuaSoSinhVien extends JFrame {
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(980, 640);
         setLocationRelativeTo(null);
+        ImageIcon appIcon = giaodien.taiIcon("logo.png", 64, 64);
+        if (appIcon != null) setIconImage(appIcon.getImage());
         hoSo.setBorder(BorderFactory.createEmptyBorder(16, 16, 16, 16));
         hoSo.setBackground(Color.WHITE);
 
