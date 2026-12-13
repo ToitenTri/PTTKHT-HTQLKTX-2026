@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9c549b84-f390-4a4f-8942-2af4e98a31df" name="Changes" comment="Delete and create prj">
+      <change beforePath="$PROJECT_DIR$/src/quanlyktx/DAO/DAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/quanlyktx/DAO/DAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/quanlyktx/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/quanlyktx/main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/quanlyktx/service/tinhphi.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/quanlyktx/service/tinhphi.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/quanlyktx/view/Admin/DangKyKTX.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/quanlyktx/view/Admin/DangKyKTX.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/HOCTAP/IT/JAVA/PTTKHT-HTQLKTX-2026" value="3NF9IHPnfs1Algk6tagn0C6NhwO" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ToitenTri&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ToitenTri/PTTKHT-HTQLKTX-2026&quot;,
+    &quot;accountId&quot;: &quot;cc12cd51-2ea2-427d-97d8-97dcbfbaeb00&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000791291" />
+      <entry key="S10" value="1.0000088954560418" />
+      <entry key="S30" value="1.0207355443239183" />
+      <entry key="S60" value="1.1488866630784196" />
+      <entry key="M2" value="1.4753335872640714" />
+      <entry key="M5" value="2.8133696007929005" />
+      <entry key="M10" value="9.956185941617896" />
+      <entry key="M15" value="19.740009656247476" />
+      <entry key="M30" value="42.35023418808377" />
+      <entry key="H1" value="63.179285697855086" />
+      <entry key="H2" value="77.40854481234886" />
+      <entry key="H4" value="85.73806244535137" />
+      <entry key="D1" value="93.3872813306491" />
+      <entry key="W1" value="94.76786106641516" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.797828737290656E-290" />
+      <entry key="S5" value="2.386438251388994E-116" />
+      <entry key="S10" value="1.544838694941385E-58" />
+      <entry key="S30" value="5.507617579623272E-20" />
+      <entry key="S60" value="2.693136151114965E-10" />
+      <entry key="M2" value="2.1357634596805533E-5" />
+      <entry key="M5" value="0.020055773616136013" />
+      <entry key="M10" value="0.19946240894079545" />
+      <entry key="M15" value="0.4297216696030822" />
+      <entry key="M30" value="0.9266374960081334" />
+      <entry key="H1" value="1.3611945578008586" />
+      <entry key="H2" value="1.6499191574161267" />
+      <entry key="H4" value="1.8165327061659757" />
+      <entry key="D1" value="1.9681813015710024" />
+      <entry key="W1" value="1.9954231215773581" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8467453123625271" />
+      <entry key="MS500" value="0.9672763296139321" />
+      <entry key="S2" value="0.9917167307382933" />
+      <entry key="S5" value="0.9966784222976689" />
+      <entry key="S10" value="0.9983467091436085" />
+      <entry key="S30" value="1.0201687219967288" />
+      <entry key="S60" value="1.148563963155761" />
+      <entry key="M2" value="1.4751380142327923" />
+      <entry key="M5" value="2.832987437520658" />
+      <entry key="M10" value="10.153888319293927" />
+      <entry key="M15" value="20.167157302235164" />
+      <entry key="M30" value="43.27400357250589" />
+      <entry key="H1" value="64.53833183074498" />
+      <entry key="H2" value="79.0571483094545" />
+      <entry key="H4" value="87.55386703678883" />
+      <entry key="D1" value="95.35533055899725" />
+      <entry key="W1" value="96.76326504446556" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MuVEBQExhDOlD8XB8Kse1j5XYI" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.DAO.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main.executor&quot;: &quot;Run&quot;,
+    &quot;JAR Application.Unnamed.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;D:/HOCTAP/IT/JAVA/PTTKHT-HTQLKTX-2026/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="JarApplication">
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Java Scratch">
+      <shortenClasspath name="NONE" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9c549b84-f390-4a4f-8942-2af4e98a31df" name="Changes" comment="" />
+      <created>1796200325473</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796200325473</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Delete and create prj" />
+    <option name="LAST_COMMIT_MESSAGE" value="Delete and create prj" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
