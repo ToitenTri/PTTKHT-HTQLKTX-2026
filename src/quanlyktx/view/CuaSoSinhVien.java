@@ -40,7 +40,7 @@ public class CuaSoSinhVien extends JFrame {
     private final JLabel congNo = new JLabel(" ");
 
     public CuaSoSinhVien() {
-        setTitle("Cổng sinh viên - KTX UTT");
+        setTitle("Cổng sinh viên - KTX HAU");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(980, 640);
         setLocationRelativeTo(null);
@@ -91,7 +91,7 @@ public class CuaSoSinhVien extends JFrame {
         hoaDon.setBorder(BorderFactory.createEmptyBorder(12, 12, 12, 12));
         hoaDon.setBackground(giaodien.NEN);
         congNo.setFont(giaodien.FONT_DAM);
-        JLabel huongDan = new JLabel("<html>Nộp tiền mặt tại văn phòng KTX hoặc chuyển khoản BIDV, Vietcombank, Viettel Money<br>theo hướng dẫn của Ban quản lý KTX UTT, 54 Triều Khúc.</html>");
+        JLabel huongDan = new JLabel("<html>Nộp tiền mặt tại văn phòng KTX hoặc chuyển khoản BIDV, Vietcombank, Viettel Money<br>theo hướng dẫn của Ban quản lý KTX HAU, km 10 nguyễn trãi.</html>");
         JPanel trenHD = new JPanel(new BorderLayout());
         trenHD.setOpaque(false);
         trenHD.add(congNo, BorderLayout.NORTH);
