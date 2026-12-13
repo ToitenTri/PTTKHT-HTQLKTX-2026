@@ -4,6 +4,8 @@ import javax.swing.*;
 import javax.swing.border.EmptyBorder;
 import javax.swing.table.DefaultTableCellRenderer;
 import java.awt.*;
+import java.io.File;
+import java.net.URL;
 
 public class giaodien {
     public static final Color NEN = new Color(0xF8FAFC);
@@ -27,7 +29,26 @@ public class giaodien {
         }
     }
 
+    public static ImageIcon taiIcon(String tenFile, int w, int h) {
+        if (tenFile == null || tenFile.isBlank()) return null;
+        ImageIcon goc = null;
+        URL url = giaodien.class.getResource("/quanlyktx/images/assets/" + tenFile);
+        if (url != null) {
+            goc = new ImageIcon(url);
+        } else {
+            File f = new File("src/quanlyktx/images/assets/" + tenFile);
+            if (f.exists()) goc = new ImageIcon(f.getAbsolutePath());
+        }
+        if (goc == null || goc.getIconWidth() <= 0) return null;
+        Image img = goc.getImage().getScaledInstance(w, h, Image.SCALE_SMOOTH);
+        return new ImageIcon(img);
+    }
+
     public static JButton nutMenu(String text) {
+        return nutMenu(text, null);
+    }
+
+    public static JButton nutMenu(String text, String iconFile) {
         JButton b = new JButton(text) {
             @Override
             protected void paintComponent(Graphics g) {
@@ -38,6 +59,11 @@ public class giaodien {
                 super.paintComponent(g);
             }
         };
+        ImageIcon icon = taiIcon(iconFile, 18, 18);
+        if (icon != null) {
+            b.setIcon(icon);
+            b.setIconTextGap(10);
+        }
         b.setContentAreaFilled(false);
         b.setBorderPainted(false);
         b.setFocusPainted(false);

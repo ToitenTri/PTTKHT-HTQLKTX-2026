@@ -19,11 +19,13 @@ public class LoginFrame extends JFrame {
     });
 
     public LoginFrame() {
-        setTitle("Đăng nhập - KTX UTT");
+        setTitle("Đăng nhập - KTX HAU");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
-        setSize(460, 520);
+        setSize(460, 600);
         setLocationRelativeTo(null);
         setResizable(false);
+        ImageIcon appIcon = giaodien.taiIcon("logo.png", 64, 64);
+        if (appIcon != null) setIconImage(appIcon.getImage());
 
         JPanel nen = new JPanel(new GridBagLayout());
         nen.setBackground(giaodien.SIDEBAR);
@@ -31,16 +33,25 @@ public class LoginFrame extends JFrame {
         JPanel the = new JPanel();
         the.setLayout(new BoxLayout(the, BoxLayout.Y_AXIS));
         the.setBackground(Color.WHITE);
-        the.setBorder(BorderFactory.createEmptyBorder(28, 28, 28, 28));
-        the.setPreferredSize(new Dimension(380, 440));
+        the.setBorder(BorderFactory.createEmptyBorder(24, 28, 24, 28));
+        the.setPreferredSize(new Dimension(380, 520));
 
-        JLabel tieuDe = new JLabel("<html><div style='text-align:center;width:320px'>HỆ THỐNG QUẢN LÝ<br>KÝ TÚC XÁ SINH VIÊN<br>KTX UTT</div></html>");
+        JLabel logoLabel = new JLabel();
+        logoLabel.setHorizontalAlignment(SwingConstants.CENTER);
+        ImageIcon logo = giaodien.taiIcon("logo.png", 72, 72);
+        if (logo != null) logoLabel.setIcon(logo);
+        logoLabel.setAlignmentX(Component.LEFT_ALIGNMENT);
+        logoLabel.setMaximumSize(new Dimension(Integer.MAX_VALUE, 76));
+
+        JLabel tieuDe = new JLabel("<html><div style='text-align:center'>HỆ THỐNG QUẢN LÝ<br>KÝ TÚC XÁ SINH VIÊN<br>KTX HAU</div></html>", SwingConstants.CENTER);
         tieuDe.setFont(giaodien.FONT_TIEU_DE);
-        tieuDe.setAlignmentX(Component.CENTER_ALIGNMENT);
+        tieuDe.setAlignmentX(Component.LEFT_ALIGNMENT);
+        tieuDe.setMaximumSize(new Dimension(Integer.MAX_VALUE, 80));
 
-        JLabel goiY = new JLabel("<html><div style='width:320px;color:#64748B'>Tài khoản demo: admin, hoso, thungan, 74DCTT20001<br>Mật khẩu: 123456</div></html>");
+        JLabel goiY = new JLabel("<html><div style='text-align:center;color:#64748B'>Tài khoản demo: admin, hoso, thungan, 74DCTT20001<br>Mật khẩu: 123456</div></html>", SwingConstants.CENTER);
         goiY.setFont(giaodien.FONT);
-        goiY.setAlignmentX(Component.CENTER_ALIGNMENT);
+        goiY.setAlignmentX(Component.LEFT_ALIGNMENT);
+        goiY.setMaximumSize(new Dimension(Integer.MAX_VALUE, 40));
 
         txtUser.setFont(giaodien.FONT);
         txtPass.setFont(giaodien.FONT);
@@ -65,6 +76,10 @@ public class LoginFrame extends JFrame {
         dangNhap.addActionListener(e -> xuLy());
         getRootPane().setDefaultButton(dangNhap);
 
+        if (logo != null) {
+            the.add(logoLabel);
+            the.add(Box.createVerticalStrut(10));
+        }
         the.add(tieuDe);
         the.add(Box.createVerticalStrut(8));
         the.add(goiY);
