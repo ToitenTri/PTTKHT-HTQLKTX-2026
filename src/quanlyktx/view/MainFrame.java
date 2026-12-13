@@ -14,7 +14,7 @@ public class MainFrame extends JFrame {
     private final ArrayList<JButton> menus = new ArrayList<>();
 
     public MainFrame() {
-        setTitle("Hệ thống quản lý ký túc xá sinh viên - KTX UTT");
+        setTitle("Hệ thống quản lý ký túc xá sinh viên - KTX HAU");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(1280, 760);
         setMinimumSize(new Dimension(1100, 680));
@@ -68,7 +68,7 @@ public class MainFrame extends JFrame {
         p.setBorder(BorderFactory.createCompoundBorder(
                 BorderFactory.createMatteBorder(0, 0, 1, 0, new Color(0xE2E8F0)),
                 BorderFactory.createEmptyBorder(10, 16, 10, 16)));
-        JLabel title = new JLabel("HỆ THỐNG QUẢN LÝ KÝ TÚC XÁ SINH VIÊN - KTX UTT");
+        JLabel title = new JLabel("HỆ THỐNG QUẢN LÝ KÝ TÚC XÁ SINH VIÊN - KTX HAU");
         title.setFont(new Font("SansSerif", Font.BOLD, 16));
         ImageIcon logoSmall = giaodien.taiIcon("logo.png", 28, 28);
         if (logoSmall != null) {
