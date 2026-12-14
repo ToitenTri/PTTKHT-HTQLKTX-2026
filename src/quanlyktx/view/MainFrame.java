@@ -36,7 +36,7 @@ public class MainFrame extends JFrame {
         them(sidebar, "Sinh viên", "student.png", new SinhVienPanel(), hoSo);
         them(sidebar, "Phòng ở", "room.png", new PhongPanel(), hoSo);
         them(sidebar, "Đăng ký", "building.png", new DangKyPanel(), hoSo);
-        them(sidebar, "Hợp đồng", "setting.png", new HopDongPanel(), hoSo);
+        them(sidebar, "Hợp đồng", "document.png", new HopDongPanel(), hoSo);
         them(sidebar, "Điện nước", "building.png", new DienNuocPanel(), thu);
         them(sidebar, "Hóa đơn", "invoice.png", new ThuPhiPanel(), thu);
         them(sidebar, "Thống kê", "analytics.png", new ThongKePanel(), true);
