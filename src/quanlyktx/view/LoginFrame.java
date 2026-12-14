@@ -48,10 +48,10 @@ public class LoginFrame extends JFrame {
         tieuDe.setAlignmentX(Component.LEFT_ALIGNMENT);
         tieuDe.setMaximumSize(new Dimension(Integer.MAX_VALUE, 80));
 
-        JLabel goiY = new JLabel("<html><div style='text-align:center;color:#64748B'>Tài khoản demo: admin, hoso, thungan, 74DCTT20001<br>Mật khẩu: 123456</div></html>", SwingConstants.CENTER);
+        JLabel goiY = new JLabel("<html><div style='text-align:center;color:#64748B'>Tài khoản phải là mã sinh viên, sinh viên chọn phần sinh viên để đăng nhập</div></html>", SwingConstants.CENTER);
         goiY.setFont(giaodien.FONT);
         goiY.setAlignmentX(Component.LEFT_ALIGNMENT);
-        goiY.setMaximumSize(new Dimension(Integer.MAX_VALUE, 40));
+        goiY.setMaximumSize(new Dimension(Integer.MAX_VALUE, 54));
 
         txtUser.setFont(giaodien.FONT);
         txtPass.setFont(giaodien.FONT);
@@ -81,9 +81,9 @@ public class LoginFrame extends JFrame {
             the.add(Box.createVerticalStrut(10));
         }
         the.add(tieuDe);
-        the.add(Box.createVerticalStrut(8));
+        the.add(Box.createVerticalStrut(4));
         the.add(goiY);
-        the.add(Box.createVerticalStrut(16));
+        the.add(Box.createVerticalStrut(8));
         the.add(nhan("Tên đăng nhập"));
         the.add(txtUser);
         the.add(Box.createVerticalStrut(8));
@@ -93,7 +93,7 @@ public class LoginFrame extends JFrame {
         the.add(Box.createVerticalStrut(8));
         the.add(nhan("Vai trò"));
         the.add(cbVai);
-        the.add(Box.createVerticalStrut(16));
+        the.add(Box.createVerticalStrut(10));
         the.add(dangNhap);
 
         nen.add(the);

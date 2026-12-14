@@ -4,56 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9c549b84-f390-4a4f-8942-2af4e98a31df" name="Changes" comment="Delete and create prj">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    <list default="true" id="9c549b84-f390-4a4f-8942-2af4e98a31df" name="Changes" comment="fix 47 errors, con 1 bug ko dang ke">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PTTKHT-HTQLKTX-2026.iml" beforeDir="false" afterPath="$PROJECT_DIR$/PTTKHT-HTQLKTX-2026.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nbproject/project.properties" beforeDir="false" afterPath="$PROJECT_DIR$/nbproject/project.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/ChonPhong.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/DangKiTaiKhoan.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/DangKyKTX.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/DangNhap_1.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Help.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/NhapThongTinSV.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/QuanLyCSVC.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/QuanLyPhong.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/SinhVienView.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Sua_thong_tin.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Sua_thong_tin_PHONG.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Sua_thong_tin_PS.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Sua_thong_tin_PSP.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Sua_thong_tin_Phat_sinh.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Sua_thong_tin_vat_tu.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Them_TT_CSVC.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Them_thong_tin_PHONG.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/Them_thong_tin_ps_phong.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/ThongKeView.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/ThongTinView.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/ThuPhi.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/User.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/add.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/admin_view.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/close.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/edit.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/giao_dien_quan_ly_sv.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/logo_2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/refresh.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/remove.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/images/setting.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/Admin/DangKyKTX.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/Admin/logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/DangKy/hide.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/DangKy/logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/DangKy/show.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/DangNhap/hide.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/DangNhap/logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/DangNhap/show.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/PTTKHT-HTQLKTX-2026/quanlyktx/view/User/logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/quanlyktx/DinhDangTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/quanlyktx/view/LoginFrame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/quanlyktx/view/LoginFrame.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -90,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.093472787324099" />
-      <entry key="MS500" value="3.236736634471908" />
-      <entry key="S2" value="7.811937013980577" />
-      <entry key="S5" value="10.016088885403407" />
-      <entry key="S10" value="10.983464600566311" />
-      <entry key="S30" value="15.714494700111121" />
-      <entry key="S60" value="30.547296270225537" />
-      <entry key="M2" value="59.974567095945154" />
-      <entry key="M5" value="124.54346368820136" />
-      <entry key="M10" value="205.79138984803086" />
-      <entry key="M15" value="264.0001453281963" />
-      <entry key="M30" value="364.89414182763403" />
-      <entry key="H1" value="447.9767659301496" />
-      <entry key="H2" value="503.96677764416074" />
-      <entry key="H4" value="536.9541963760145" />
-      <entry key="D1" value="567.5165382595054" />
-      <entry key="W1" value="573.0658318049569" />
+      <entry key="MS100" value="1.1911137789396693" />
+      <entry key="MS500" value="3.162467166443046" />
+      <entry key="S2" value="10.692268440864476" />
+      <entry key="S5" value="21.956826128473214" />
+      <entry key="S10" value="31.54832661009584" />
+      <entry key="S30" value="42.306764401609236" />
+      <entry key="S60" value="46.96900833406448" />
+      <entry key="M2" value="59.91302736918894" />
+      <entry key="M5" value="109.67938387495938" />
+      <entry key="M10" value="189.13403281359498" />
+      <entry key="M15" value="258.9653022735729" />
+      <entry key="M30" value="402.4052237791829" />
+      <entry key="H1" value="536.9107782654903" />
+      <entry key="H2" value="634.1081664881367" />
+      <entry key="H4" value="693.5245653501637" />
+      <entry key="D1" value="749.8873789375074" />
+      <entry key="W1" value="760.251459444866" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="6.335968488871011E-223" />
-      <entry key="S10" value="7.960027032586642E-112" />
-      <entry key="S30" value="9.512782751890135E-38" />
-      <entry key="S60" value="3.539404594046652E-19" />
-      <entry key="M2" value="7.742640631237908E-10" />
-      <entry key="M5" value="3.3571735971862535E-4" />
-      <entry key="M10" value="0.02580644903902784" />
-      <entry key="M15" value="0.10992556701727414" />
-      <entry key="M30" value="0.4686683218914677" />
-      <entry key="H1" value="0.96805062364985" />
-      <entry key="H2" value="1.3913987143034239" />
-      <entry key="H4" value="1.6681599409471763" />
-      <entry key="D1" value="1.9404279097223218" />
-      <entry key="W1" value="1.9913789683360663" />
+      <entry key="S5" value="2.272177612966049E-291" />
+      <entry key="S10" value="4.766824650881698E-146" />
+      <entry key="S30" value="3.721737941975084E-49" />
+      <entry key="S60" value="7.000826518615702E-25" />
+      <entry key="M2" value="1.088926721229327E-12" />
+      <entry key="M5" value="2.4278263465564737E-5" />
+      <entry key="M10" value="0.006939851227596905" />
+      <entry key="M15" value="0.04579801498330985" />
+      <entry key="M30" value="0.3025098846410667" />
+      <entry key="H1" value="0.7777411074699301" />
+      <entry key="H2" value="1.2471540180879988" />
+      <entry key="H4" value="1.5793265420170253" />
+      <entry key="D1" value="1.9228108036562896" />
+      <entry key="W1" value="1.988786048967179" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0074326741553794" />
-      <entry key="MS500" value="3.188368623419111" />
-      <entry key="S2" value="7.782478168154057" />
-      <entry key="S5" value="10.000887593367883" />
-      <entry key="S10" value="10.975025478217281" />
-      <entry key="S30" value="15.70869924484525" />
-      <entry key="S60" value="30.540829884345186" />
-      <entry key="M2" value="59.96850659571134" />
-      <entry key="M5" value="124.53923727645892" />
-      <entry key="M10" value="205.81340823796288" />
-      <entry key="M15" value="264.10644616927635" />
-      <entry key="M30" value="365.3594083073627" />
-      <entry key="H1" value="448.94214570413953" />
-      <entry key="H2" value="505.35644492873126" />
-      <entry key="H4" value="538.6213628378747" />
-      <entry key="D1" value="569.4567797738459" />
-      <entry key="W1" value="575.0571835905092" />
+      <entry key="MS100" value="1.097476796154017" />
+      <entry key="MS500" value="3.114138970096085" />
+      <entry key="S2" value="10.652487625365746" />
+      <entry key="S5" value="21.924587141923386" />
+      <entry key="S10" value="31.525301053940712" />
+      <entry key="S30" value="42.29646290942013" />
+      <entry key="S60" value="46.9632764973694" />
+      <entry key="M2" value="59.90934432824203" />
+      <entry key="M5" value="109.67655834119242" />
+      <entry key="M10" value="189.13826146193966" />
+      <entry key="M15" value="259.0083286510098" />
+      <entry key="M30" value="402.70482834799844" />
+      <entry key="H1" value="537.6859964686662" />
+      <entry key="H2" value="635.3535740595922" />
+      <entry key="H4" value="695.102852525657" />
+      <entry key="D1" value="751.8099883550541" />
+      <entry key="W1" value="762.2402159577728" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -237,6 +190,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Delete and create prj" />
-    <option name="LAST_COMMIT_MESSAGE" value="Delete and create prj" />
+    <MESSAGE value="fix 47 errors, con 1 bug ko dang ke" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix 47 errors, con 1 bug ko dang ke" />
   </component>
 </project>
